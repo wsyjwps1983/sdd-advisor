@@ -1,0 +1,58 @@
+{
+  "id": "frontend-new-project",
+  "name": "前端新项目套餐",
+  "description": "适合从 0 开始的前端项目，2-3 天快速搭建",
+  
+  "matchRules": {
+    "role": ["frontend", "fullstack"],
+    "scenario": ["new-project"],
+    "techStack": ["react", "vue", "typescript", "javascript"]
+  },
+  
+  "skills": [
+    {
+      "id": "react-best-practices",
+      "name": "React 最佳实践",
+      "source": "vercel-labs/agent-skills@react-best-practices",
+      "reason": "提供 React 项目结构和编码规范，非常适合新项目快速搭建",
+      "usage": "项目初始化后运行，生成标准目录结构",
+      "priority": 1,
+      "category": "project-structure",
+      "estimatedTime": "30 分钟"
+    },
+    {
+      "id": "component-test-generator",
+      "name": "组件测试生成器",
+      "source": "testing-skills@component-test-generator",
+      "reason": "自动生成组件测试用例，提升测试覆盖率",
+      "usage": "写完组件后运行，生成测试文件",
+      "priority": 2,
+      "category": "testing",
+      "estimatedTime": "1 小时"
+    },
+    {
+      "id": "ts-doc-generator",
+      "name": "TypeScript 文档生成器",
+      "source": "docs-skills@ts-doc-generator",
+      "reason": "自动生成 TypeScript 类型文档，减少手动维护",
+      "usage": "写完类型定义后运行，生成 API 文档",
+      "priority": 3,
+      "category": "documentation",
+      "estimatedTime": "30 分钟"
+    },
+    {
+      "id": "code-reviewer",
+      "name": "代码审查助手",
+      "source": "review-skills@code-reviewer",
+      "reason": "自动审查代码质量，发现潜在问题",
+      "usage": "提交代码前运行，生成审查报告",
+      "priority": 4,
+      "category": "quality",
+      "estimatedTime": "15 分钟"
+    }
+  ],
+  
+  "notes": "此套餐适合 React/Vue 前端项目，如果是 TypeScript 项目，建议额外添加 ts-doc-generator",
+  "estimatedTime": "2-3 天",
+  "difficulty": "入门"
+}

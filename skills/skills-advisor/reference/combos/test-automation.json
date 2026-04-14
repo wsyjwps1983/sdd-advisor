@@ -1,0 +1,58 @@
+{
+  "id": "test-automation",
+  "name": "测试自动化套餐",
+  "description": "适合测试工程师或需要写测试的开发者",
+  
+  "matchRules": {
+    "role": ["test", "frontend", "backend", "fullstack"],
+    "scenario": ["testing", "new-feature", "legacy-code"],
+    "techStack": ["jest", "vitest", "playwright", "cypress", "pytest", "go-test"]
+  },
+  
+  "skills": [
+    {
+      "id": "test-case-generator",
+      "name": "测试用例生成器",
+      "source": "testing-skills@test-case-generator",
+      "reason": "根据需求文档或代码自动生成测试用例",
+      "usage": "输入需求描述或选中代码，生成测试用例列表",
+      "priority": 1,
+      "category": "testing",
+      "estimatedTime": "1 小时"
+    },
+    {
+      "id": "e2e-test-builder",
+      "name": "E2E 测试构建器",
+      "source": "testing-skills@e2e-builder",
+      "reason": "自动生成 Playwright/Cypress E2E 测试脚本",
+      "usage": "描述测试场景，生成完整的 E2E 测试代码",
+      "priority": 2,
+      "category": "testing",
+      "estimatedTime": "2 小时"
+    },
+    {
+      "id": "mock-data-generator",
+      "name": "Mock 数据生成器",
+      "source": "testing-skills@mock-generator",
+      "reason": "生成逼真的测试数据，支持各种数据类型",
+      "usage": "定义数据结构，生成 Mock 数据",
+      "priority": 3,
+      "category": "testing",
+      "estimatedTime": "30 分钟"
+    },
+    {
+      "id": "test-report-analyzer",
+      "name": "测试报告分析器",
+      "source": "testing-skills@report-analyzer",
+      "reason": "分析测试失败原因，给出修复建议",
+      "usage": "上传测试报告，AI 分析失败原因",
+      "priority": 4,
+      "category": "testing",
+      "estimatedTime": "30 分钟"
+    }
+  ],
+  
+  "notes": "测试自动化需要持续维护，建议配合 CI/CD 使用",
+  "estimatedTime": "1-2 天",
+  "difficulty": "入门"
+}

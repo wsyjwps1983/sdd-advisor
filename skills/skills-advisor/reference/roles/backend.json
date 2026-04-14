@@ -1,0 +1,27 @@
+{
+  "id": "backend",
+  "name": "后端开发",
+  "description": "负责服务器端业务逻辑和 API 开发",
+  
+  "commonTechStacks": [
+    "go", "python", "java", "node", "rust",
+    "django", "flask", "fastapi",
+    "spring", "gin", "echo", "fiber",
+    "mysql", "postgres", "mongodb", "redis",
+    "docker", "kubernetes", "grpc", "graphql"
+  ],
+  
+  "commonScenarios": [
+    "new-project",
+    "legacy-code",
+    "new-feature",
+    "testing",
+    "docs",
+    "review"
+  ],
+  
+  "defaultCombos": [
+    "backend-legacy-code",
+    "test-automation"
+  ]
+}

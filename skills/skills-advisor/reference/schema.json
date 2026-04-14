@@ -1,0 +1,107 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "skills-advisor-combo-schema",
+  "title": "Skill Combo Schema",
+  "description": "Schema for defining skill combinations in Skills Advisor",
+  
+  "type": "object",
+  "required": ["id", "name", "description", "matchRules", "skills"],
+  
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier for this combo",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "name": {
+      "type": "string",
+      "description": "Human-readable name",
+      "maxLength": 100
+    },
+    "description": {
+      "type": "string",
+      "description": "Brief description of this combo",
+      "maxLength": 500
+    },
+    "matchRules": {
+      "type": "object",
+      "required": ["role", "scenario"],
+      "properties": {
+        "role": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Matching roles (e.g., 'frontend', 'backend', 'all')"
+        },
+        "scenario": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Matching scenarios (e.g., 'new-project', 'legacy-code', 'all')"
+        },
+        "techStack": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Optional: matching tech stacks"
+        }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "source", "reason", "usage", "priority"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique skill identifier"
+          },
+          "name": {
+            "type": "string",
+            "description": "Human-readable skill name"
+          },
+          "source": {
+            "type": "string",
+            "description": "Installation source (e.g., 'owner/repo@skill')",
+            "pattern": "^[\\w-]+/[\\w-]+@[\\w-]+$"
+          },
+          "reason": {
+            "type": "string",
+            "description": "Why this skill is recommended"
+          },
+          "usage": {
+            "type": "string",
+            "description": "Basic usage instructions"
+          },
+          "priority": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10,
+            "description": "Priority order (1 = highest)"
+          },
+          "category": {
+            "type": "string",
+            "description": "Optional category (e.g., 'testing', 'documentation')"
+          },
+          "estimatedTime": {
+            "type": "string",
+            "description": "Optional: estimated setup time"
+          }
+        }
+      }
+    },
+    "notes": {
+      "type": "string",
+      "description": "Optional additional notes"
+    },
+    "estimatedTime": {
+      "type": "string",
+      "description": "Optional: total estimated time for this combo"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["入门", "进阶", "高级"],
+      "description": "Optional: difficulty level"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ai-starter",
+  "version": "1.2.0",
+  "displayName": "AI Starter - 智能体选型顾问",
+  "description": "帮助 AI 初学者快速确定适合自己的工具组合：IDE + 开发框架 + Skills + MCP",
+  "author": "WorkBuddy Community",
+  "tags": ["入门", "选型", "配置", "AI转型", "前端AI转型"],
+  "triggers": [
+    "选型", "配置推荐", "怎么入门", "开始做AI", "帮我选框架",
+    "AI入门", "从哪里开始", "我要做XXX智能体", "配置技能",
+    "工具组合", "最佳实践", "前端AI转型", "Web开发AI", "AI开发环境"
+  ],
+  "readme": "SKILL.md",
+  "license": "MIT"
+}

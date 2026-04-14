@@ -1,0 +1,27 @@
+{
+  "id": "frontend",
+  "name": "前端开发",
+  "description": "负责 Web 前端界面开发",
+  
+  "commonTechStacks": [
+    "react", "vue", "angular", "svelte",
+    "typescript", "javascript",
+    "webpack", "vite", "rollup",
+    "tailwind", "sass", "less",
+    "jest", "vitest", "playwright", "cypress"
+  ],
+  
+  "commonScenarios": [
+    "new-project",
+    "legacy-code",
+    "new-feature",
+    "testing",
+    "docs",
+    "review"
+  ],
+  
+  "defaultCombos": [
+    "frontend-new-project",
+    "test-automation"
+  ]
+}

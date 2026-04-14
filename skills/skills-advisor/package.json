@@ -1,0 +1,29 @@
+{
+  "name": "skills-advisor",
+  "version": "0.1.0",
+  "description": "AI 开发环境配置顾问 - 通过多轮对话帮助用户配置最适合的 Skills 组合",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "build": "tsc",
+    "test": "bun test"
+  },
+  "keywords": [
+    "skills",
+    "advisor",
+    "claude-code",
+    "cursor",
+    "ai",
+    "developer-tools"
+  ],
+  "author": "老严团队",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

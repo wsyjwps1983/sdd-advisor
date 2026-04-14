@@ -1,0 +1,58 @@
+{
+  "id": "backend-legacy-code",
+  "name": "后端老项目接手套餐",
+  "description": "适合接手老的后端项目，快速理解业务和代码",
+  
+  "matchRules": {
+    "role": ["backend", "fullstack"],
+    "scenario": ["legacy-code"],
+    "techStack": ["go", "python", "java", "node", "rust"]
+  },
+  
+  "skills": [
+    {
+      "id": "code-explainer",
+      "name": "代码解释器",
+      "source": "understanding-skills@code-explainer",
+      "reason": "快速理解老代码的业务逻辑和架构设计",
+      "usage": "选中代码片段，让 AI 解释其功能和设计意图",
+      "priority": 1,
+      "category": "understanding",
+      "estimatedTime": "1 小时"
+    },
+    {
+      "id": "api-doc-generator",
+      "name": "API 文档生成器",
+      "source": "docs-skills@api-doc-generator",
+      "reason": "为老项目生成 API 文档，方便后续维护",
+      "usage": "扫描项目代码，生成 Swagger/OpenAPI 文档",
+      "priority": 2,
+      "category": "documentation",
+      "estimatedTime": "2 小时"
+    },
+    {
+      "id": "test-coverage-analyzer",
+      "name": "测试覆盖率分析器",
+      "source": "testing-skills@coverage-analyzer",
+      "reason": "分析现有测试覆盖情况，找出薄弱环节",
+      "usage": "运行测试后生成覆盖率报告",
+      "priority": 3,
+      "category": "testing",
+      "estimatedTime": "1 小时"
+    },
+    {
+      "id": "refactoring-assistant",
+      "name": "重构助手",
+      "source": "refactor-skills@assistant",
+      "reason": "安全地重构老代码，改善代码质量",
+      "usage": "选中代码，让 AI 建议重构方案并执行",
+      "priority": 4,
+      "category": "quality",
+      "estimatedTime": "2-4 小时"
+    }
+  ],
+  
+  "notes": "接手老项目建议先用代码解释器快速理解，再逐步补充文档和测试",
+  "estimatedTime": "3-5 天",
+  "difficulty": "进阶"
+}
